@@ -2,7 +2,7 @@
   "name": "biobuzz-shot-sim",
   "version": "1.0.0",
   "private": true,
-  "description": "Shot simulator for the FTC 2026-27 BIOBUZZ HIVE: drag a robot anywhere, pick a goBILDA motor, get POSSIBLE / NOT CONSISTENT / WON'T WORK.",
+  "description": "Shot simulator for the FTC 2026-27 BIOBUZZ HIVE: place the shooter anywhere, pick a motor and flywheel, get the scoring window, the tolerance margin and an export table for the robot.",
   "license": "MIT",
   "scripts": {
     "build": "node tools/build.mjs",
