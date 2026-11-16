@@ -8,7 +8,7 @@ Status: trial. Tell us what was confusing after your first session.
 
 ## What you need
 
-- Your shooter, set up as in the simulator (wheel, gearing, hood angle, ball type, mouth height). Change the simulator's Robot config first if it does not match.
+- Your shooter, set up as in the simulator (wheel, gearing, hood angle, ball type, mouth height). Change the simulator's Robot config first if it does not match. A custom wheel or custom motor works too: enter it in Robot config before you make the test plan.
 - About 15 balls of one type and 20 minutes.
 - A flat floor clear of obstacles, a tape measure, masking tape and a marker. Open the simulator on a laptop or phone next to the shooter.
 - A way to read the **motor encoder rpm at the moment of release** (telemetry, a logged value or a printout). The setpoint is not good enough: the flywheel dips and may not reach it.
@@ -48,9 +48,9 @@ Press **Fit eta**. The report shows:
 - **repeat this one** next to settings with an outlier shot or a spread far larger than the others. Reshoot that setting and fit again,
 - the shot-to-shot spread as an effective **plus or minus rpm**, a number for how precisely your flywheel repeats.
 
-**Single eta** fits one value (the default and usually best with 15 shots). **Per-rpm** fits a value for each tested rpm and interpolates; the live simulator still uses one eta (the value at the middle of your range), and only the report and the export convert speed to rpm along the curve. Use it only when the residuals show a clear trend with rpm.
+**Single eta** fits one value (the default and usually best with 15 shots). **Per-rpm** fits a value for each tested rpm and interpolates; the live simulator (including the burst panel) still uses one eta (the value at the middle of your range), and only the report and the export convert speed to rpm along the curve. Use it only when the residuals show a clear trend with rpm.
 
-**Apply eta** writes the value into the simulator (the eta slider, which may then sit outside its usual 0.30 to 0.50 range), recalculates every rpm and saves the calibration (value, date and your raw data) with your configuration. The eta control shows **calibrated** with the date. Moving the slider afterwards makes it a manual value again. **Clear calibration** removes the record and keeps the current value.
+**Apply eta** writes the value into the simulator (the eta slider, which may then sit outside its usual range of 0.30 to 0.50 for a single wheel or 0.80 to 0.95 for two wheels), recalculates every rpm and saves the calibration (value, date and your raw data) with your configuration. The eta control shows **calibrated** with the date. Moving the slider afterwards makes it a manual value again. **Clear calibration** removes the record and keeps the current value.
 
 ## 5. Check it: the scoring bracket at a HIVE
 
